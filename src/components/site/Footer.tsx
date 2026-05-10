@@ -43,7 +43,7 @@ export function Footer() {
       <div className="mx-auto mt-12 flex max-w-7xl flex-col items-center justify-between gap-4 px-6 sm:flex-row">
         <div className="text-xs text-white/40">© {new Date().getFullYear()} Nexora Labs. All rights reserved.</div>
         <div className="flex items-center gap-3">
-          {[Github, Twitter, Linkedin, Send].map((I, i) => (
+          {[GitBranch, MessageCircle, Briefcase, Send].map((I, i) => (
             <a key={i} href="#"
                className="group relative inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-white/[0.03] text-white/70 transition hover:text-white">
               <span className="absolute inset-0 rounded-full bg-gradient-to-br from-primary to-violet opacity-0 blur-md transition group-hover:opacity-60" />
