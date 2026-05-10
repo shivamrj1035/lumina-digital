@@ -1,5 +1,4 @@
-import { GitBranch, MessageCircle, Linkedin2Icon, Send } from "lucide-react";
-import { Globe, AtSign, Briefcase } from "lucide-react";
+import { GitBranch, MessageCircle, Briefcase, Send } from "lucide-react";
 
 export function Footer() {
   return (
